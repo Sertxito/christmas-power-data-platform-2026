@@ -59,7 +59,7 @@ Cada versión está fijada en `global.json`, `Directory.Packages.props` (NuGet, 
 
 ## Pendiente de verificación en ejecución
 
-- Revisión humana: las 30 fichas están `reviewed` con revisor `sergio.hierro.cinos@avanade.com`, según la aprobación del usuario. Las fuentes son páginas de Wikipedia comprobadas con WebFetch; respaldan los conceptos, no los materiales ni la seguridad.
+- Revisión humana: las 30 fichas están `reviewed` con revisor `Sertxito`, según la aprobación del usuario. Las fuentes son páginas de Wikipedia comprobadas con WebFetch; respaldan los conceptos, no los materiales ni la seguridad.
 - Aspire Dashboard: ejecutado con Podman 5.8.1 (imagen `9.5`). Las trazas de la API llegan y muestran sus spans.
 - Demo 2 (latencia y error inducidos): verificada en la respuesta de la API y en Aspire.
 - Frontend: probado en el navegador contra la API real (generar volcanes).
