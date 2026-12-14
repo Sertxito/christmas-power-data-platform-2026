@@ -1,0 +1,87 @@
+{
+  "id": "exp-quimica-ph-lombarda-001",
+  "title": "Indicador de pH con papel tornasol",
+  "description": "Clasificar disoluciones caseras como ácidas o básicas usando papel tornasol.",
+  "category": "Química",
+  "scientificConcepts": [
+    "pH",
+    "ácidos y bases",
+    "indicadores"
+  ],
+  "minimumAge": 10,
+  "maximumAge": 14,
+  "estimatedDurationMinutes": 40,
+  "materials": [
+    {
+      "name": "Tiras de papel tornasol rojo y azul",
+      "quantity": "10",
+      "unit": "tiras",
+      "notes": "Comprar en tienda de química o farmacia."
+    },
+    {
+      "name": "Vinagre blanco",
+      "quantity": "50",
+      "unit": "ml",
+      "notes": "Ácido acético diluido. Lo manipula el adulto."
+    },
+    {
+      "name": "Bicarbonato de sodio disuelto en agua",
+      "quantity": "50",
+      "unit": "ml",
+      "notes": "Disolución básica suave. Lo prepara el adulto."
+    },
+    {
+      "name": "Agua del grifo",
+      "quantity": "50",
+      "unit": "ml",
+      "notes": "Referencia neutra."
+    },
+    {
+      "name": "Vasos de plástico",
+      "quantity": "4",
+      "unit": "unidades",
+      "notes": "Uno por disolución."
+    }
+  ],
+  "instructions": [
+    "Etiquetar los vasos y verter una pequeña cantidad de cada disolución.",
+    "Mojar una tira de tornasol rojo y otra de azul en cada vaso.",
+    "Anotar el color final de cada tira.",
+    "Clasificar las disoluciones como ácidas, básicas o neutras."
+  ],
+  "safetyRecommendations": [
+    "Gafas de protección y guantes para todos los participantes.",
+    "El adulto manipula el vinagre y la disolución de bicarbonato.",
+    "No ingerir ninguna disolución y lavarse las manos al terminar."
+  ],
+  "supervision": "Adulto responsable durante toda la actividad.",
+  "learningObjectives": [
+    "Relacionar el color del tornasol con ácidos y bases.",
+    "Clasificar disoluciones según su acidez."
+  ],
+  "scientificExplanation": "El papel tornasol es un indicador de pH: en medio ácido el papel azul se vuelve rojo y en medio básico el rojo se vuelve azul.",
+  "adaptationsByAge": {
+    "10": "Clasificar las disoluciones y anotar el resultado en una tabla.",
+    "14": "Predecir el color antes de mojar cada tira y justificar la predicción."
+  },
+  "participantLimitations": "Vigilar alergias y sensibilidad cutánea. Usar guantes al manipular el papel mojado.",
+  "sourceId": "wikipedia-litmus",
+  "sourceTitle": "Litmus - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Litmus",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:35.1086994Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

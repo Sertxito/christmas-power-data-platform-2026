@@ -1,0 +1,82 @@
+{
+  "id": "exp-tierra-sismos-001",
+  "title": "Ondas sísmicas con un muelle",
+  "description": "Generar ondas de compresión y de cizalla en un muelle largo para compararlas con las ondas de un terremoto.",
+  "category": "Ciencias de la Tierra",
+  "scientificConcepts": [
+    "ondas sísmicas",
+    "ondas P",
+    "ondas S",
+    "terremotos"
+  ],
+  "minimumAge": 10,
+  "maximumAge": 14,
+  "estimatedDurationMinutes": 35,
+  "materials": [
+    {
+      "name": "Muelle largo de juguete (tipo slinky)",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Estirado sobre una superficie libre."
+    },
+    {
+      "name": "Cronómetro",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para medir la velocidad de la onda."
+    },
+    {
+      "name": "Cinta métrica",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para medir la distancia recorrida."
+    },
+    {
+      "name": "Superficie libre de unos 5 m",
+      "quantity": "1",
+      "unit": "zona",
+      "notes": "Sin obstáculos."
+    }
+  ],
+  "instructions": [
+    "Estirar el muelle sobre el suelo entre dos participantes.",
+    "Generar una onda de compresión empujando un extremo hacia el otro y medir el tiempo de llegada.",
+    "Generar una onda de cizalla moviendo un extremo de lado a lado y comparar.",
+    "Comparar qué onda llega antes y cuál mueve el muelle perpendicularmente."
+  ],
+  "safetyRecommendations": [
+    "No estirar el muelle hacia la cara de nadie.",
+    "Soltar el muelle con cuidado para que no salte.",
+    "Mantener el espacio libre de obstáculos."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Diferenciar ondas P (compresión) y S (cizalla).",
+    "Comparar la velocidad de dos tipos de onda."
+  ],
+  "scientificExplanation": "Los terremotos generan distintos tipos de onda. Las ondas P son de compresión y las más rápidas; las ondas S son de cizalla, llegan después y mueven el terreno perpendicularmente a su dirección de propagación.",
+  "adaptationsByAge": {
+    "10": "Dibujar el movimiento del muelle en cada tipo de onda.",
+    "14": "Calcular la velocidad de cada onda a partir de la distancia y el tiempo medidos."
+  },
+  "participantLimitations": "Vigilar a los participantes con problemas de espalda al estirar el muelle.",
+  "sourceId": "wikipedia-seismic-wave",
+  "sourceTitle": "Seismic wave - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Seismic_wave",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:35.1843215Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

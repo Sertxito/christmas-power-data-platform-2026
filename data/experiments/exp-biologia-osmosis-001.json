@@ -1,0 +1,81 @@
+{
+  "id": "exp-biologia-osmosis-001",
+  "title": "Ósmosis en una patata",
+  "description": "Comparar el peso y la firmeza de trozos de patata en agua pura y en agua con mucha sal.",
+  "category": "Biología",
+  "scientificConcepts": [
+    "ósmosis",
+    "membrana semipermeable",
+    "concentración de soluto"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 12,
+  "estimatedDurationMinutes": 45,
+  "materials": [
+    {
+      "name": "Patata",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Cortada en 4 bastones iguales."
+    },
+    {
+      "name": "Agua del grifo",
+      "quantity": "200",
+      "unit": "ml",
+      "notes": "En un vaso."
+    },
+    {
+      "name": "Agua con sal disuelta",
+      "quantity": "200",
+      "unit": "ml",
+      "notes": "Dos cucharadas de sal."
+    },
+    {
+      "name": "Balanza de cocina",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para pesar los bastones."
+    }
+  ],
+  "instructions": [
+    "Pesar cada bastón de patata y anotar el peso inicial.",
+    "Colocar dos bastones en agua y dos en agua con sal.",
+    "Esperar 30 minutos y volver a pesarlos.",
+    "Comparar los cambios de peso y de firmeza."
+  ],
+  "safetyRecommendations": [
+    "Usar utensilios de cocina solo para la actividad; no comer las patatas después.",
+    "No ingerir el agua salada.",
+    "Lavarse las manos al terminar."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Describir la ósmosis como movimiento de agua a través de una membrana.",
+    "Relacionar la concentración de sal con el cambio de peso de la patata."
+  ],
+  "scientificExplanation": "La ósmosis es el movimiento de disolvente a través de una membrana semipermeable hacia la zona de mayor concentración de soluto. En biología, el disolvente suele ser agua.",
+  "adaptationsByAge": {
+    "8": "Predecir qué bastón pesará más al final y comprobarlo.",
+    "12": "Calcular el porcentaje de cambio de peso en cada agua y comparar."
+  },
+  "participantLimitations": "Ninguna específica.",
+  "sourceId": "wikipedia-osmosis",
+  "sourceTitle": "Osmosis - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Osmosis",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.8037461Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

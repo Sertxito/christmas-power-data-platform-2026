@@ -1,0 +1,82 @@
+{
+  "id": "exp-biologia-germinacion-001",
+  "title": "Condiciones para la germinación",
+  "description": "Comparar la germinación de semillas con y sin agua, luz o temperatura adecuada.",
+  "category": "Biología",
+  "scientificConcepts": [
+    "germinación",
+    "agua",
+    "temperatura",
+    "oxígeno"
+  ],
+  "minimumAge": 6,
+  "maximumAge": 10,
+  "estimatedDurationMinutes": 30,
+  "materials": [
+    {
+      "name": "Semillas de judía o lenteja",
+      "quantity": "12",
+      "unit": "semillas",
+      "notes": "Cuatro por recipiente."
+    },
+    {
+      "name": "Tres recipientes de plástico con algodón húmedo",
+      "quantity": "3",
+      "unit": "unidades",
+      "notes": "Con algodón humedecido."
+    },
+    {
+      "name": "Recipiente seco con algodón",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Sin agua."
+    },
+    {
+      "name": "Rotulador",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para etiquetar."
+    }
+  ],
+  "instructions": [
+    "Colocar cuatro semillas en cada recipiente y etiquetarlos.",
+    "Dejar un recipiente con algodón húmedo a temperatura ambiente, otro en frío y el seco sin agua.",
+    "Revisar cada día durante una semana y anotar qué semillas germinan.",
+    "Comparar las condiciones y explicar cuál es necesaria."
+  ],
+  "safetyRecommendations": [
+    "No ingerir las semillas.",
+    "Lavarse las manos después de tocarlas.",
+    "Mantener los recipientes fuera del alcance de niños pequeños."
+  ],
+  "supervision": "Adulto presente durante el montaje.",
+  "learningObjectives": [
+    "Identificar agua, temperatura y oxígeno como condiciones de la germinación.",
+    "Comparar resultados de un experimento con una sola variable cambiada."
+  ],
+  "scientificExplanation": "Para germinar, una semilla necesita temperatura adecuada, agua y oxígeno. El agua hace que la semilla se hinche y rompa su cubierta, y el oxígeno alimenta la respiración de la semilla que germina.",
+  "adaptationsByAge": {
+    "6": "Dibujar cada recipiente y marcar las semillas que brotan.",
+    "10": "Escribir una hipótesis sobre qué condición falta en el recipiente seco y comprobarla."
+  },
+  "participantLimitations": "Ninguna específica.",
+  "sourceId": "wikipedia-germination",
+  "sourceTitle": "Germination - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Germination",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.7577795Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

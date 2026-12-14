@@ -1,0 +1,25 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/agent/">
+    <Project Path="src/agent/ScienceActivityAgent.Agent.csproj" />
+  </Folder>
+  <Folder Name="/src/api/">
+    <Project Path="src/api/ScienceActivityAgent.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/application/">
+    <Project Path="src/application/ScienceActivityAgent.Application.csproj" />
+  </Folder>
+  <Folder Name="/src/domain/">
+    <Project Path="src/domain/ScienceActivityAgent.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/infrastructure/">
+    <Project Path="src/infrastructure/ScienceActivityAgent.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/observability/">
+    <Project Path="src/observability/ScienceActivityAgent.Observability.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/unit/">
+    <Project Path="tests/unit/ScienceActivityAgent.Tests.Unit.csproj" />
+  </Folder>
+</Solution>

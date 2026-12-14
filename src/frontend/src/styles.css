@@ -1,0 +1,6 @@
+/* Estilos globales mínimos. Los estilos de la pantalla están en app.css. */
+html,
+body {
+  margin: 0;
+  background: #f4f6fa;
+}

@@ -1,0 +1,270 @@
+<header class="app-header">
+  <p class="eyebrow">Ciencia en el aula</p>
+  <h1>Generador de actividades científicas</h1>
+  <p class="lead">Busca un experimento revisado en el catálogo y prepara la actividad completa con materiales, planificación, seguridad y fuentes.</p>
+</header>
+
+<main class="layout">
+  <section class="card" aria-labelledby="generate-title">
+    <h2 id="generate-title">Nueva actividad</h2>
+
+    <form [formGroup]="generateForm" (ngSubmit)="generate()" novalidate class="form-grid">
+      <label class="field field-wide">
+        <span>Tema</span>
+        <input type="text" formControlName="topic" placeholder="Por ejemplo: volcanes" autocomplete="off" />
+        @if (generateForm.controls.topic.touched && generateForm.controls.topic.invalid) {
+          <small class="field-error">Indica un tema.</small>
+        }
+      </label>
+
+      <label class="field">
+        <span>Edad</span>
+        <input type="number" formControlName="age" min="1" />
+      </label>
+
+      <label class="field">
+        <span>Participantes</span>
+        <input type="number" formControlName="participants" min="1" />
+      </label>
+
+      <label class="field">
+        <span>Duración (minutos)</span>
+        <input type="number" formControlName="durationMinutes" min="1" />
+      </label>
+
+      <label class="field field-wide">
+        <span>Restricciones <em>(opcional)</em></span>
+        <input type="text" formControlName="constraints" placeholder="Por ejemplo: sin llama, aula sin agua corriente" autocomplete="off" />
+      </label>
+
+      <div class="form-actions field-wide">
+        <button type="submit" class="primary" [disabled]="busy()">Generar actividad</button>
+      </div>
+    </form>
+
+    @if (status(); as current) {
+      <p class="status" role="status" aria-live="polite" [attr.data-status]="current">
+        {{ statusLabels[current] }}
+      </p>
+    }
+    @if (status() === 'error') {
+      <p class="alert alert-error" role="alert">{{ errorMessage() }}</p>
+    }
+  </section>
+
+  @if (activity(); as a) {
+    <section class="card result" aria-labelledby="result-title">
+      <header class="result-header">
+        <p class="eyebrow">Experimento <code>{{ a.experimentId }}</code></p>
+        <h2 id="result-title">{{ a.title }}</h2>
+        <p class="meta">
+          {{ a.topic }} · {{ a.age }} años · {{ a.participants }} participantes · {{ a.durationMinutes }} min
+        </p>
+      </header>
+
+      @if (a.validation.humanReviewRequired) {
+        <div class="alert alert-review" role="note">
+          <strong>Revisión humana requerida.</strong>
+          Demo técnica: no realizar en casa ni sin supervisión. Revisa esta actividad antes de usarla con menores.
+        </div>
+      }
+      @for (warning of a.validation.warnings; track $index) {
+        <p class="alert alert-warning">{{ warning }}</p>
+      }
+      @for (error of a.validation.errors; track error.code) {
+        <p class="alert alert-error"><code>{{ error.code }}</code> {{ error.message }}</p>
+      }
+
+      <div class="block">
+        <h3>Objetivos de aprendizaje</h3>
+        <ul>
+          @for (objective of a.learningObjectives; track $index) {
+            <li>{{ objective }}</li>
+          }
+        </ul>
+      </div>
+
+      <div class="block">
+        <h3>Materiales</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Material</th>
+                <th>Cantidad</th>
+                <th>Unidad</th>
+                <th>Notas</th>
+                <th>Referencia</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (material of a.materials; track $index) {
+                <tr>
+                  <td>{{ material.name }}</td>
+                  <td>{{ material.quantity }}</td>
+                  <td>{{ material.unit }}</td>
+                  <td>{{ material.notes }}</td>
+                  <td><code>{{ material.sourceReference }}</code></td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>Instrucciones</h3>
+        <ol>
+          @for (step of a.instructions; track $index) {
+            <li>{{ step }}</li>
+          }
+        </ol>
+      </div>
+
+      <div class="block">
+        <h3>Planificación <span class="total">({{ scheduleTotal() }} de {{ a.durationMinutes }} min)</span></h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Bloque</th>
+                <th>Minutos</th>
+                <th>Descripción</th>
+                <th>Objetivo</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (block of a.schedule; track $index) {
+                <tr>
+                  <td>{{ block.name }}</td>
+                  <td>{{ block.durationMinutes }}</td>
+                  <td>{{ block.description }}</td>
+                  <td>{{ block.objective }}</td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>Adaptación pedagógica</h3>
+        <p class="meta">Lenguaje: {{ a.pedagogicalAdaptation.language }} · Profundidad: {{ a.pedagogicalAdaptation.scientificDepth }}</p>
+        @if (a.pedagogicalAdaptation.questions.length) {
+          <h4>Preguntas</h4>
+          <ul>
+            @for (question of a.pedagogicalAdaptation.questions; track $index) {
+              <li>{{ question }}</li>
+            }
+          </ul>
+        }
+        @if (a.pedagogicalAdaptation.dynamics.length) {
+          <h4>Dinámicas</h4>
+          <ul>
+            @for (dynamic of a.pedagogicalAdaptation.dynamics; track $index) {
+              <li>{{ dynamic }}</li>
+            }
+          </ul>
+        }
+      </div>
+
+      <div class="block">
+        <h3>Seguridad</h3>
+        <ul>
+          @for (precaution of a.safety.precautions; track $index) {
+            <li>{{ precaution }}</li>
+          }
+        </ul>
+        <p><strong>Supervisión:</strong> {{ a.safety.supervision }}</p>
+        @if (a.safety.restrictions.length) {
+          <h4>Restricciones</h4>
+          <ul>
+            @for (restriction of a.safety.restrictions; track $index) {
+              <li>{{ restriction }}</li>
+            }
+          </ul>
+        }
+      </div>
+
+      <div class="block">
+        <h3>Fuentes</h3>
+        <ul class="sources">
+          @for (source of a.sources; track source.id) {
+            <li>
+              <code>{{ source.id }}</code>
+              @if (source.url) {
+                <a [href]="source.url" target="_blank" rel="noopener noreferrer">{{ source.title }}</a>
+              } @else {
+                <span>{{ source.title }}</span>
+              }
+              @if (source.section) {
+                <span class="meta"> · {{ source.section }}</span>
+              }
+            </li>
+          }
+        </ul>
+      </div>
+
+      <div class="block adapt">
+        <h3>Adaptar esta actividad</h3>
+        <form [formGroup]="adaptForm" (ngSubmit)="adapt()" novalidate class="form-grid">
+          <label class="field">
+            <span>Edad objetivo</span>
+            <input type="number" formControlName="targetAge" min="1" />
+          </label>
+
+          <label class="field">
+            <span>Duración (minutos, opcional)</span>
+            <input type="number" formControlName="durationMinutes" min="1" />
+          </label>
+
+          <label class="field">
+            <span>Profundidad científica</span>
+            <select formControlName="scientificDepth">
+              @for (option of depthOptions; track option.value) {
+                <option [value]="option.value">{{ option.label }}</option>
+              }
+            </select>
+          </label>
+
+          <label class="checkbox">
+            <input type="checkbox" formControlName="keepExperiment" />
+            <span>Mantener experimento</span>
+          </label>
+
+          <div class="form-actions field-wide">
+            <button type="submit" class="secondary" [disabled]="adaptBusy()">Adaptar actividad</button>
+          </div>
+        </form>
+
+        @if (adaptStatus(); as current) {
+          <p class="status" role="status" aria-live="polite" [attr.data-status]="current">
+            {{ statusLabels[current] }}
+          </p>
+        }
+        @if (adaptStatus() === 'error') {
+          <p class="alert alert-error" role="alert">{{ adaptError() }}</p>
+        }
+      </div>
+
+      <footer class="telemetry">
+        <div>
+          <span class="label">Trace ID</span>
+          <code>{{ a.traceId }}</code>
+        </div>
+        <div>
+          <span class="label">Execution ID</span>
+          <code>{{ a.executionId }}</code>
+        </div>
+        <div>
+          <span class="label">Duración</span>
+          <span>{{ a.durationMs }} ms</span>
+        </div>
+        <div>
+          <span class="label">Estado</span>
+          <span>{{ a.status }}</span>
+        </div>
+      </footer>
+    </section>
+  }
+</main>

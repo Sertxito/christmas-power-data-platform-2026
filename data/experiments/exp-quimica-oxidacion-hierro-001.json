@@ -1,0 +1,81 @@
+{
+  "id": "exp-quimica-oxidacion-hierro-001",
+  "title": "Oxidación del hierro",
+  "description": "Comparar clavos de hierro expuestos a distintas condiciones de humedad y oxígeno durante varios días.",
+  "category": "Química",
+  "scientificConcepts": [
+    "oxidación",
+    "óxido de hierro",
+    "oxígeno y humedad"
+  ],
+  "minimumAge": 10,
+  "maximumAge": 14,
+  "estimatedDurationMinutes": 45,
+  "materials": [
+    {
+      "name": "Clavos de hierro sin tratar",
+      "quantity": "3",
+      "unit": "unidades",
+      "notes": "Limpiarlos con papel de lija antes."
+    },
+    {
+      "name": "Tarros con tapa",
+      "quantity": "3",
+      "unit": "unidades",
+      "notes": "Transparentes."
+    },
+    {
+      "name": "Agua",
+      "quantity": "100",
+      "unit": "ml",
+      "notes": "Para uno de los tarros."
+    },
+    {
+      "name": "Gel de sílice o bolsa desecante",
+      "quantity": "1",
+      "unit": "bolsa",
+      "notes": "Para el tarro seco."
+    }
+  ],
+  "instructions": [
+    "Colocar un clavo en cada tarro: uno con agua, uno seco con desecante y uno al aire libre.",
+    "Cerrar los tarros con tapa y dejarlos en un lugar seguro durante varios días.",
+    "Observar y anotar los cambios de color cada día.",
+    "Comparar los tres clavos y explicar qué condiciones aceleran la oxidación."
+  ],
+  "safetyRecommendations": [
+    "No ingerir ni tocar el agua de los tarros sin guantes.",
+    "El desecante no se come; mantenerlo fuera del alcance de niños pequeños.",
+    "Lavarse las manos después de manipular los clavos."
+  ],
+  "supervision": "Adulto responsable durante toda la actividad.",
+  "learningObjectives": [
+    "Describir la oxidación del hierro como reacción con oxígeno y agua.",
+    "Comparar condiciones que favorecen la formación de óxido."
+  ],
+  "scientificExplanation": "El hierro reacciona con el oxígeno en presencia de agua o humedad y forma óxidos de hierro, conocidos como óxido.",
+  "adaptationsByAge": {
+    "10": "Dibujar y puntuar el color de cada clavo cada día.",
+    "14": "Formular una hipótesis sobre qué condición es la más importante y contrastarla con los resultados."
+  },
+  "participantLimitations": "Vigilar alergias al níquel o a metales en general al manipular los clavos.",
+  "sourceId": "wikipedia-rust",
+  "sourceTitle": "Rust - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rust",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:35.0918594Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

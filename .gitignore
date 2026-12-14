@@ -1,0 +1,20 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+TestResults/
+
+# Node / Angular
+node_modules/
+.angular/
+dist/
+
+# Datos y registros locales de ejecución
+data/activities.db
+data/activities.db-*
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db

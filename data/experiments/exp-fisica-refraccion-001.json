@@ -1,0 +1,81 @@
+{
+  "id": "exp-fisica-refraccion-001",
+  "title": "Refracción de la luz en agua",
+  "description": "Observar cómo parece doblarse un lápiz al introducirlo en agua y relacionarlo con el cambio de velocidad de la luz.",
+  "category": "Física",
+  "scientificConcepts": [
+    "refracción",
+    "índice de refracción",
+    "velocidad de la luz en medios"
+  ],
+  "minimumAge": 10,
+  "maximumAge": 14,
+  "estimatedDurationMinutes": 30,
+  "materials": [
+    {
+      "name": "Vaso transparente",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Con agua hasta la mitad."
+    },
+    {
+      "name": "Lápiz o palito recto",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Limpio y seco."
+    },
+    {
+      "name": "Hoja con una raya",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para ver la deformación desde detrás del vaso."
+    },
+    {
+      "name": "Linterna pequeña",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Opcional, para observar la desviación."
+    }
+  ],
+  "instructions": [
+    "Colocar la hoja con la raya detrás del vaso.",
+    "Introducir el lápiz en el agua en diagonal y observar desde el lateral.",
+    "Dibujar lo observado y comparar con el lápiz fuera del agua.",
+    "Explicar el resultado en términos de cambio de dirección de la luz."
+  ],
+  "safetyRecommendations": [
+    "No usar vidrio: preferir vasos de plástico transparente.",
+    "Secar el suelo si se derrama agua.",
+    "No mirar directamente el haz de la linterna a los ojos."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Describir la refracción como cambio de dirección de la luz al cambiar de medio.",
+    "Relacionar el cambio de velocidad con la desviación de la luz."
+  ],
+  "scientificExplanation": "La refracción es el cambio de dirección de una onda al pasar de un medio a otro. La luz cambia de velocidad al entrar en el agua y, si llega en ángulo, se desvía hacia la normal al entrar en un material más lento.",
+  "adaptationsByAge": {
+    "10": "Describir qué ocurre con el lápiz y dibujarlo con y sin agua.",
+    "14": "Relacionar la desviación con las velocidades de la luz en aire y en agua."
+  },
+  "participantLimitations": "Ninguna específica; vigilar el vidrio si se usa en lugar de plástico.",
+  "sourceId": "wikipedia-refraction",
+  "sourceTitle": "Refraction - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Refraction",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.9462044Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

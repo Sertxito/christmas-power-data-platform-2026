@@ -1,0 +1,89 @@
+{
+  "id": "exp-fisica-densidad-001",
+  "title": "Capas de líquidos por densidad",
+  "description": "Apilar líquidos de distinta densidad y observar cómo se ordenan en capas.",
+  "category": "Física",
+  "scientificConcepts": [
+    "densidad",
+    "masa",
+    "volumen",
+    "mezclas de líquidos"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 12,
+  "estimatedDurationMinutes": 40,
+  "materials": [
+    {
+      "name": "Vaso alto transparente",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Uno por grupo."
+    },
+    {
+      "name": "Miel",
+      "quantity": "30",
+      "unit": "ml",
+      "notes": "Líquido denso."
+    },
+    {
+      "name": "Agua con colorante alimentario",
+      "quantity": "50",
+      "unit": "ml",
+      "notes": "Una capa intermedia."
+    },
+    {
+      "name": "Aceite de cocina",
+      "quantity": "50",
+      "unit": "ml",
+      "notes": "Menos denso que el agua."
+    },
+    {
+      "name": "Cuchara",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para verter despacio."
+    }
+  ],
+  "instructions": [
+    "Predecir el orden de las capas según la densidad.",
+    "Verter la miel en el fondo del vaso.",
+    "Verter despacio el agua coloreada con la cuchara sobre la miel.",
+    "Verter despacio el aceite y observar las capas.",
+    "Comparar el orden observado con la predicción."
+  ],
+  "safetyRecommendations": [
+    "No ingerir ninguno de los líquidos.",
+    "Limpiar derrames de aceite de inmediato para evitar resbalones.",
+    "Lavarse las manos al terminar."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Relacionar la densidad con la posición de las capas.",
+    "Predecir el orden de líquidos a partir de una medida de densidad."
+  ],
+  "scientificExplanation": "La densidad es la relación entre la masa de una sustancia y su volumen. Al apilar líquidos no miscibles, el de mayor densidad queda abajo y el de menor densidad queda arriba.",
+  "adaptationsByAge": {
+    "8": "Ordenar las capas de la más densa a la menos densa.",
+    "12": "Medir masa y volumen de cada líquido y calcular su densidad."
+  },
+  "participantLimitations": "Vigilar alergias alimentarias a la miel y al aceite.",
+  "sourceId": "wikipedia-density",
+  "sourceTitle": "Density - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Density",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.9050285Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

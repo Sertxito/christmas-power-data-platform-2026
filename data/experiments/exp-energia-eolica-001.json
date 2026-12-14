@@ -1,0 +1,87 @@
+{
+  "id": "exp-energia-eolica-001",
+  "title": "Turbina de viento con hélice casera",
+  "description": "Construir una hélice de cartón y comprobar cuánta electricidad produce un pequeño generador al soplar.",
+  "category": "Energía",
+  "scientificConcepts": [
+    "energía eólica",
+    "energía cinética del viento",
+    "generador"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 12,
+  "estimatedDurationMinutes": 45,
+  "materials": [
+    {
+      "name": "Cartón fino",
+      "quantity": "1",
+      "unit": "hoja",
+      "notes": "Para las palas de la hélice."
+    },
+    {
+      "name": "Motor de juguete que funcione como generador",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Conectado a un LED."
+    },
+    {
+      "name": "LED pequeño",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Indicador."
+    },
+    {
+      "name": "Cables con pinzas de cocodrilo",
+      "quantity": "2",
+      "unit": "unidades",
+      "notes": "Aislados."
+    },
+    {
+      "name": "Ventilador pequeño",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para simular el viento; el adulto lo maneja."
+    }
+  ],
+  "instructions": [
+    "Cortar y doblar el cartón para formar una hélice de tres palas y fijarla al eje del motor.",
+    "Conectar el motor al LED con los cables.",
+    "Colocar el ventilador a distancia fija y encenderlo.",
+    "Observar si el LED se enciende y cambiar la distancia del ventilador."
+  ],
+  "safetyRecommendations": [
+    "Mantener los dedos alejados de la hélice mientras gira.",
+    "El adulto maneja el ventilador; no ponerlo cerca de cables sueltos.",
+    "No meter objetos en el ventilador."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Describir una turbina eólica como conversor de energía del viento en electricidad.",
+    "Relacionar la velocidad del viento con la energía producida."
+  ],
+  "scientificExplanation": "Una turbina eólica convierte la energía cinética del viento en energía mecánica de giro y después en electricidad.",
+  "adaptationsByAge": {
+    "8": "Comprobar si el LED se enciende con el ventilador a dos distancias.",
+    "12": "Medir la intensidad del LED a distintas velocidades del ventilador y comparar."
+  },
+  "participantLimitations": "Ninguna específica.",
+  "sourceId": "wikipedia-wind-turbine",
+  "sourceTitle": "Wind turbine - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Wind_turbine",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.8794225Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "exp-fisica-pendulo-001",
+  "title": "Periodo de un péndulo",
+  "description": "Medir cómo cambia el tiempo de oscilación de un péndulo al variar su longitud.",
+  "category": "Física",
+  "scientificConcepts": [
+    "péndulo simple",
+    "periodo de oscilación",
+    "gravedad"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 12,
+  "estimatedDurationMinutes": 40,
+  "materials": [
+    {
+      "name": "Cuerda o hilo",
+      "quantity": "2",
+      "unit": "metros",
+      "notes": "Dos longitudes distintas."
+    },
+    {
+      "name": "Peso pequeño (tuerca o bola de plastilina)",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Sujeto al extremo del hilo."
+    },
+    {
+      "name": "Soporte fijo (barra o picaporte)",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para colgar el péndulo."
+    },
+    {
+      "name": "Cronómetro",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Puede ser un teléfono."
+    }
+  ],
+  "instructions": [
+    "Atar el peso al hilo y colgarlo del soporte con una longitud corta.",
+    "Separar el péndulo unos pocos centímetros y soltarlo sin empujarlo.",
+    "Medir el tiempo de 10 oscilaciones y dividir entre 10 para obtener el periodo.",
+    "Repetir con la longitud larga y comparar los resultados.",
+    "Anotar los datos en una tabla y comentar qué cambió."
+  ],
+  "safetyRecommendations": [
+    "Mantener una distancia de seguridad para que el peso no golpee a nadie.",
+    "Usar pesos pequeños y sin bordes afilados.",
+    "Sujetar el soporte con firmeza antes de soltar el péndulo."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Medir un periodo de oscilación con repetición.",
+    "Relacionar la longitud de un péndulo con su periodo."
+  ],
+  "scientificExplanation": "En un péndulo de oscilaciones pequeñas, el periodo se calcula con T = 2π√(ℓ/g), donde ℓ es la longitud y g la gravedad. La fórmula no incluye la masa del peso, así que cambiar la longitud modifica el periodo.",
+  "adaptationsByAge": {
+    "8": "Predecir qué pasará con la longitud larga y comprobarlo con el cronómetro.",
+    "12": "Calcular el periodo teórico con la fórmula y comparar con el medido."
+  },
+  "participantLimitations": "Evitar que el péndulo golpee la cara. Ningún participante debe trepar para sujetar el soporte.",
+  "sourceId": "wikipedia-pendulum-mechanics",
+  "sourceTitle": "Pendulum (mechanics) - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pendulum_(mechanics)",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.9352752Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

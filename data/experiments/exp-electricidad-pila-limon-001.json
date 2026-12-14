@@ -1,0 +1,87 @@
+{
+  "id": "exp-electricidad-pila-limon-001",
+  "title": "Pila de limón con dos metales",
+  "description": "Construir una pila sencilla con limón y dos metales distintos para encender un LED pequeño.",
+  "category": "Electricidad",
+  "scientificConcepts": [
+    "pila electroquímica",
+    "electrolito",
+    "diferencia de potencial"
+  ],
+  "minimumAge": 10,
+  "maximumAge": 14,
+  "estimatedDurationMinutes": 40,
+  "materials": [
+    {
+      "name": "Limones",
+      "quantity": "3",
+      "unit": "unidades",
+      "notes": "Jugosos; no se comen después."
+    },
+    {
+      "name": "Tira de cobre",
+      "quantity": "3",
+      "unit": "unidades",
+      "notes": "Una por limón."
+    },
+    {
+      "name": "Tira de zinc",
+      "quantity": "3",
+      "unit": "unidades",
+      "notes": "Una por limón."
+    },
+    {
+      "name": "LED pequeño",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Requiere unos 2 V; puede necesitar varios limones en serie."
+    },
+    {
+      "name": "Cables con pinzas de cocodrilo",
+      "quantity": "4",
+      "unit": "unidades",
+      "notes": "Aislados."
+    }
+  ],
+  "instructions": [
+    "Introducir una tira de cobre y una de zinc en cada limón sin que se toquen.",
+    "Conectar los limones en serie: cobre de uno con zinc del siguiente.",
+    "Conectar los extremos al LED y observar si se enciende.",
+    "Anotar cuántos limones hacen falta para encenderlo."
+  ],
+  "safetyRecommendations": [
+    "No ingerir el limón ni el zumo de la pila.",
+    "Usar guantes si hay cortes en las manos.",
+    "Lavarse las manos después de manipular los metales."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Describir una pila como sistema que produce una diferencia de potencial por reacciones químicas.",
+    "Relacionar el número de pilas en serie con la tensión obtenida."
+  ],
+  "scientificExplanation": "En una pila con dos electrodos metálicos distintos y un electrolito, el zinc se oxida y pasa al electrolito, mientras que los iones de hidrógeno se reducen en el cobre. El flujo de electrones por el circuito externo produce la corriente.",
+  "adaptationsByAge": {
+    "10": "Contar cuántos limones son necesarios y dibujar el montaje.",
+    "14": "Probar con otro electrolito (agua con sal) y comparar la intensidad del LED."
+  },
+  "participantLimitations": "Vigilar alergias a los cítricos y al zinc o cobre.",
+  "sourceId": "wikipedia-voltaic-pile",
+  "sourceTitle": "Voltaic pile - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Voltaic_pile",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.8511768Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

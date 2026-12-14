@@ -1,0 +1,82 @@
+{
+  "id": "exp-fisica-flotacion-001",
+  "title": "Flotación y principio de Arquímedes",
+  "description": "Comprobar qué objetos flotan en agua y relacionar la flotación con la densidad y el volumen desplazado.",
+  "category": "Física",
+  "scientificConcepts": [
+    "flotación",
+    "principio de Arquímedes",
+    "densidad",
+    "empuje"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 14,
+  "estimatedDurationMinutes": 45,
+  "materials": [
+    {
+      "name": "Recipiente grande transparente",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Con agua hasta la mitad."
+    },
+    {
+      "name": "Objetos variados (corcho, tapón de metal, plastilina, canica)",
+      "quantity": "6",
+      "unit": "unidades",
+      "notes": "Pequeños y secos."
+    },
+    {
+      "name": "Vaso medidor con agua",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para medir el agua desplazada."
+    },
+    {
+      "name": "Balanza de cocina",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Opcional."
+    }
+  ],
+  "instructions": [
+    "Predecir qué objetos flotarán y anotar la predicción.",
+    "Colocar cada objeto con cuidado en el recipiente y observar si flota o se hunde.",
+    "Con la plastilina, hacer una forma que flote y otra que se hunda; comparar el agua desplazada.",
+    "Comparar las predicciones con los resultados y explicar las diferencias."
+  ],
+  "safetyRecommendations": [
+    "Trabajar sobre una superficie que no resbale y secar los derrames.",
+    "No ingerir ningún objeto ni el agua del recipiente.",
+    "Usar solo objetos pequeños que no se puedan tragar."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Predecir la flotación comparando objetos.",
+    "Relacionar la flotación con el agua desplazada."
+  ],
+  "scientificExplanation": "Según el principio de Arquímedes, un cuerpo sumergido recibe un empuje igual al peso del fluido que desplaza. Un objeto flota cuando su densidad es menor que la del fluido, y se hunde cuando es mayor.",
+  "adaptationsByAge": {
+    "8": "Clasificar los objetos en los que flotan y los que se hunden.",
+    "14": "Calcular la densidad de los objetos a partir de masa y volumen y comparar con la del agua."
+  },
+  "participantLimitations": "Vigilar a los participantes con alergia a materiales como el látex en el caso de la plastilina.",
+  "sourceId": "wikipedia-buoyancy",
+  "sourceTitle": "Buoyancy - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Buoyancy",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.9161128Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

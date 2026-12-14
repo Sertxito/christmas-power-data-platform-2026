@@ -1,0 +1,81 @@
+{
+  "id": "exp-quimica-evaporacion-001",
+  "title": "Evaporación en la superficie",
+  "description": "Comparar la velocidad de evaporación del agua en distintas condiciones.",
+  "category": "Química",
+  "scientificConcepts": [
+    "evaporación",
+    "vaporización",
+    "superficie de un líquido"
+  ],
+  "minimumAge": 6,
+  "maximumAge": 10,
+  "estimatedDurationMinutes": 25,
+  "materials": [
+    {
+      "name": "Dos platos hondos",
+      "quantity": "2",
+      "unit": "unidades",
+      "notes": "Iguales."
+    },
+    {
+      "name": "Agua",
+      "quantity": "50",
+      "unit": "ml",
+      "notes": "Igual cantidad en cada plato."
+    },
+    {
+      "name": "Rotulador",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para marcar los niveles."
+    },
+    {
+      "name": "Ventilador pequeño o hoja de papel para abanicar",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para la condición con aire."
+    }
+  ],
+  "instructions": [
+    "Verter la misma cantidad de agua en los dos platos y marcar el nivel inicial.",
+    "Dejar un plato en reposo y el otro con aire moviéndose sobre la superficie.",
+    "Revisar el nivel cada 5 minutos y anotar los cambios.",
+    "Comparar qué plato se evaporó más rápido y explicar por qué."
+  ],
+  "safetyRecommendations": [
+    "Si se usa ventilador, mantener los dedos alejados de las aspas.",
+    "No ingerir el agua de los platos.",
+    "Secar el suelo si se derrama agua."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Describir la evaporación como paso de líquido a vapor en la superficie.",
+    "Identificar factores que aceleran la evaporación."
+  ],
+  "scientificExplanation": "La evaporación es un tipo de vaporización que ocurre en la superficie de un líquido cuando pasa a la fase gaseosa. El aire en movimiento sobre la superficie favorece que el vapor se aleje y la evaporación sea más rápida.",
+  "adaptationsByAge": {
+    "6": "Dibujar el nivel del agua al inicio y al final.",
+    "10": "Comparar varias condiciones (sol, sombra, aire) y anotar el tiempo que tarda en bajar el nivel."
+  },
+  "participantLimitations": "Ninguna específica.",
+  "sourceId": "wikipedia-evaporation",
+  "sourceTitle": "Evaporation - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Evaporation",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:35.0790744Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

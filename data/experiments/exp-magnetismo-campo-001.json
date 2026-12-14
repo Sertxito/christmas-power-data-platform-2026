@@ -1,0 +1,81 @@
+{
+  "id": "exp-magnetismo-campo-001",
+  "title": "Líneas del campo magnético con limaduras",
+  "description": "Hacer visible el campo magnético de un imán con limaduras de hierro sobre papel.",
+  "category": "Magnetismo",
+  "scientificConcepts": [
+    "campo magnético",
+    "líneas de campo",
+    "intensidad del campo"
+  ],
+  "minimumAge": 10,
+  "maximumAge": 14,
+  "estimatedDurationMinutes": 35,
+  "materials": [
+    {
+      "name": "Imán de barra",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Potente pero seguro."
+    },
+    {
+      "name": "Limaduras de hierro",
+      "quantity": "10",
+      "unit": "g",
+      "notes": "Limpias y secas."
+    },
+    {
+      "name": "Hoja de papel grueso o acetato",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para colocar encima del imán."
+    },
+    {
+      "name": "Lupa",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Opcional."
+    }
+  ],
+  "instructions": [
+    "Colocar el imán bajo la hoja de papel.",
+    "Espolvorear las limaduras de forma homogénea sobre el papel, sin apretar.",
+    "Golpear suavemente el papel y observar cómo se alinean las limaduras.",
+    "Dibujar las líneas observadas e indicar dónde son más densas."
+  ],
+  "safetyRecommendations": [
+    "No respirar el polvo de limaduras; trabajar sobre una superficie amplia.",
+    "Usar gafas de protección para evitar que el polvo llegue a los ojos.",
+    "Lavarse las manos al terminar y no llevarse las limaduras a la boca."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Visualizar el campo magnético con limaduras.",
+    "Relacionar la densidad de líneas con la intensidad del campo."
+  ],
+  "scientificExplanation": "El campo magnético es la región en la que actúan fuerzas magnéticas. Las limaduras de hierro se alinean con las líneas de campo: su dirección coincide con la del campo y su separación indica la intensidad.",
+  "adaptationsByAge": {
+    "10": "Dibujar las líneas y marcar los puntos de mayor intensidad.",
+    "14": "Comparar el patrón de un imán de barra con el de dos imanes enfrentados."
+  },
+  "participantLimitations": "Vigilar alergias y sensibilidad respiratoria al polvo de hierro.",
+  "sourceId": "wikipedia-magnetic-field",
+  "sourceTitle": "Magnetic field - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Magnetic_field",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.9779387Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "exp-medioambiente-compost-001",
+  "title": "Compostaje en bolsa",
+  "description": "Preparar una bolsa de compost con restos vegetales y observar cómo cambia durante varias semanas.",
+  "category": "Medioambiente",
+  "scientificConcepts": [
+    "compostaje",
+    "descomposición",
+    "microorganismos",
+    "materia orgánica"
+  ],
+  "minimumAge": 6,
+  "maximumAge": 12,
+  "estimatedDurationMinutes": 30,
+  "materials": [
+    {
+      "name": "Restos vegetales (frutas, verduras, cáscaras)",
+      "quantity": "500",
+      "unit": "g",
+      "notes": "Sin carne, pescado ni lácteos."
+    },
+    {
+      "name": "Hojas secas",
+      "quantity": "250",
+      "unit": "g",
+      "notes": "Material marrón."
+    },
+    {
+      "name": "Tierra de jardín",
+      "quantity": "2",
+      "unit": "puñados",
+      "notes": "Aporta microorganismos."
+    },
+    {
+      "name": "Bolsa de plástico transparente con agujeros",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para ventilar."
+    },
+    {
+      "name": "Agua",
+      "quantity": "100",
+      "unit": "ml",
+      "notes": "Para mantener la humedad."
+    }
+  ],
+  "instructions": [
+    "Mezclar restos vegetales, hojas secas y tierra dentro de la bolsa.",
+    "Humedecer la mezcla con agua sin encharcarla.",
+    "Cerrar la bolsa con agujeros y dejarla en un lugar templado.",
+    "Revisar cada semana el olor, el color y el volumen, y anotarlos."
+  ],
+  "safetyRecommendations": [
+    "Lavarse las manos después de tocar la mezcla.",
+    "No abrir la bolsa si huele muy mal; avisar al adulto.",
+    "No ingerir el compost ni dejarlo al alcance de niños pequeños."
+  ],
+  "supervision": "Adulto presente durante el montaje y las revisiones.",
+  "learningObjectives": [
+    "Describir el compostaje como descomposición de materia orgánica por microorganismos.",
+    "Identificar la humedad y el aire como condiciones del proceso."
+  ],
+  "scientificExplanation": "El compostaje es la descomposición aerobia de materia orgánica en un material parecido al humus. Lo realizan bacterias y hongos, que necesitan humedad, aire y un equilibrio entre materiales ricos en carbono y en nitrógeno.",
+  "adaptationsByAge": {
+    "6": "Dibujar la bolsa cada semana y anotar si cambia de color.",
+    "12": "Comparar una bolsa con aire y otra cerrada y explicar la diferencia."
+  },
+  "participantLimitations": "Vigilar alergias al polen y al moho de la tierra.",
+  "sourceId": "wikipedia-compost",
+  "sourceTitle": "Compost - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Compost",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:35.0100863Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

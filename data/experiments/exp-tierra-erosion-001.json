@@ -1,0 +1,87 @@
+{
+  "id": "exp-tierra-erosion-001",
+  "title": "Erosión de una ladera con agua",
+  "description": "Simular la erosión de una ladera de tierra al verter agua y comparar una superficie con y sin cobertura vegetal.",
+  "category": "Ciencias de la Tierra",
+  "scientificConcepts": [
+    "erosión",
+    "transporte de sedimentos",
+    "cobertura vegetal"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 12,
+  "estimatedDurationMinutes": 40,
+  "materials": [
+    {
+      "name": "Bandeja rectangular con borde",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Inclinada con un libro."
+    },
+    {
+      "name": "Tierra húmeda",
+      "quantity": "1",
+      "unit": "kg",
+      "notes": "Llenar la mitad de la bandeja."
+    },
+    {
+      "name": "Hierba o musgo",
+      "quantity": "1",
+      "unit": "puñado",
+      "notes": "Para la mitad con cobertura."
+    },
+    {
+      "name": "Regadera o jarra",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para verter agua lentamente."
+    },
+    {
+      "name": "Recipiente para recoger el agua",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Al pie de la bandeja."
+    }
+  ],
+  "instructions": [
+    "Inclinar la bandeja con un libro y llenarla de tierra húmeda.",
+    "Cubrir una mitad con hierba y dejar la otra al descubierto.",
+    "Verter la misma cantidad de agua en cada mitad desde la parte alta.",
+    "Observar qué mitad pierde más tierra y anotar el agua recogida turbia."
+  ],
+  "safetyRecommendations": [
+    "Lavarse las manos después de tocar la tierra.",
+    "No ingerir el agua turbia.",
+    "Mantener la bandeja en una superficie que se pueda limpiar."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Describir la erosión como remoción y transporte de suelo por el agua.",
+    "Relacionar la cobertura vegetal con la pérdida de suelo."
+  ],
+  "scientificExplanation": "La erosión es la acción de procesos superficiales, como el agua o el viento, que remueven suelo o roca y los transportan a otro lugar, donde se depositan.",
+  "adaptationsByAge": {
+    "8": "Dibujar las dos mitades antes y después del agua.",
+    "12": "Medir la tierra arrastrada en cada mitad y comparar los resultados."
+  },
+  "participantLimitations": "Ninguna específica.",
+  "sourceId": "wikipedia-erosion",
+  "sourceTitle": "Erosion - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Erosion",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:35.1222207Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

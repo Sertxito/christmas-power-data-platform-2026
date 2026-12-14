@@ -1,0 +1,82 @@
+{
+  "id": "exp-electricidad-estatica-001",
+  "title": "Electricidad estática con globo y papel",
+  "description": "Un globo frotado con cabello se carga electrostáticamente y atrae trocitos de papel.",
+  "category": "Electricidad y magnetismo",
+  "scientificConcepts": [
+    "electricidad estática",
+    "carga por frotamiento",
+    "fuerzas de atracción"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 12,
+  "estimatedDurationMinutes": 30,
+  "materials": [
+    {
+      "name": "Globo de látex o similar",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Uno por pareja de participantes."
+    },
+    {
+      "name": "Trocitos de papel",
+      "quantity": "10",
+      "unit": "trozos",
+      "notes": "Papel de seda o papel de periódico cortado pequeño."
+    },
+    {
+      "name": "Superficie plana de plástico o madera",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para depositar el papel."
+    },
+    {
+      "name": "Lana o paño seco",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para frotar el globo."
+    }
+  ],
+  "instructions": [
+    "Repartir los materiales en parejas y comprobar que el globo y el papel están secos.",
+    "Colocar los trocitos de papel sobre la superficie.",
+    "Frotar el globo durante unos 20 segundos con la lana o el cabello.",
+    "Acercar el globo a los trocitos sin tocarlos y observar.",
+    "Anotar qué ocurre y comparar con la predicción inicial."
+  ],
+  "safetyRecommendations": [
+    "No acercar el globo a los ojos ni a la cara.",
+    "Usar globos fuera del alcance de niños pequeños para evitar que los tragen.",
+    "Si algún participante tiene alergia al látex, usar un globo de otro material."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Explicar que el frotamiento transfiere cargas eléctricas entre materiales.",
+    "Describir la atracción entre un objeto cargado y otro neutro."
+  ],
+  "scientificExplanation": "Al frotar el globo contra el cabello se transfiere carga eléctrica entre ambos materiales y el globo queda con carga negativa. Los trocitos de papel, que son neutros, se polarizan y son atraídos por el globo cargado.",
+  "adaptationsByAge": {
+    "8": "Lenguaje sencillo, predicción en voz alta y dibujo de lo observado.",
+    "12": "Añadir preguntas sobre por qué se atraen también objetos neutros y qué ocurre con dos globos cargados."
+  },
+  "participantLimitations": "Alergia al látex. Evitar que los globos entren en contacto con la boca.",
+  "sourceId": "wikipedia-static-electricity",
+  "sourceTitle": "Static electricity - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Static_electricity",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:31:18.9935436Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "exp-electricidad-circuito-001",
+  "title": "Circuito cerrado con pila y bombilla",
+  "description": "Montar un circuito cerrado con una pila, cables y una bombilla o LED y comprobar cuándo se enciende.",
+  "category": "Electricidad",
+  "scientificConcepts": [
+    "circuito eléctrico",
+    "circuito cerrado",
+    "corriente"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 12,
+  "estimatedDurationMinutes": 40,
+  "materials": [
+    {
+      "name": "Pila de 1,5 V con portapilas",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Solo pilas de 1,5 V."
+    },
+    {
+      "name": "LED o bombilla de baja tensión",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para 1,5 V."
+    },
+    {
+      "name": "Cables con pinzas de cocodrilo",
+      "quantity": "4",
+      "unit": "unidades",
+      "notes": "Aislados."
+    },
+    {
+      "name": "Interruptor sencillo",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Opcional."
+    }
+  ],
+  "instructions": [
+    "Conectar la pila, el LED y los cables formando un circuito cerrado.",
+    "Comprobar que el LED se enciende.",
+    "Abrir el circuito (quitar un cable) y observar qué ocurre.",
+    "Dibujar el circuito y señalar el camino cerrado que sigue la corriente."
+  ],
+  "safetyRecommendations": [
+    "Nunca conectar la pila directamente a los dos polos sin carga: no provocar cortocircuitos.",
+    "No usar pilas de coche, de red ni baterías recargables grandes.",
+    "Extraer las pilas al terminar y no calentarlas."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Describir un circuito cerrado como camino de retorno de la corriente.",
+    "Comprobar qué elementos son necesarios para que el LED se encienda."
+  ],
+  "scientificExplanation": "Un circuito eléctrico es una red formada por un bucle cerrado que da un camino de retorno a la corriente. Si el bucle se abre, la corriente no circula y el LED no se enciende.",
+  "adaptationsByAge": {
+    "8": "Dibujar el camino del circuito con flechas.",
+    "12": "Añadir un interruptor y explicar cómo controla el circuito."
+  },
+  "participantLimitations": "Ninguna específica.",
+  "sourceId": "wikipedia-electrical-network",
+  "sourceTitle": "Electrical network - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Electrical_network",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.8183839Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

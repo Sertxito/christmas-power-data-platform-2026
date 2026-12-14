@@ -1,0 +1,87 @@
+{
+  "id": "exp-quimica-cristales-001",
+  "title": "Cristales de sal al enfriar una disolución",
+  "description": "Preparar una disolución saturada de sal o alumbre y observar la formación de cristales.",
+  "category": "Química",
+  "scientificConcepts": [
+    "disolución",
+    "sobresaturación",
+    "cristalización"
+  ],
+  "minimumAge": 10,
+  "maximumAge": 14,
+  "estimatedDurationMinutes": 50,
+  "materials": [
+    {
+      "name": "Sal de mesa o alumbre",
+      "quantity": "50",
+      "unit": "g",
+      "notes": "Alumbre da cristales más visibles."
+    },
+    {
+      "name": "Agua caliente",
+      "quantity": "100",
+      "unit": "ml",
+      "notes": "Solo la manipula el adulto."
+    },
+    {
+      "name": "Vaso de cristal resistente al calor",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Lo usa el adulto."
+    },
+    {
+      "name": "Hilo de algodón",
+      "quantity": "1",
+      "unit": "trozo",
+      "notes": "Atado a un palillo para colgarlo en la disolución."
+    },
+    {
+      "name": "Palillo",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para sujetar el hilo."
+    }
+  ],
+  "instructions": [
+    "El adulto disuelve la sal en el agua caliente hasta que no se disuelva más.",
+    "Colgar el hilo con el palillo sobre el vaso, sin que toque el fondo.",
+    "Dejar enfriar sin mover el vaso durante varios días.",
+    "Observar y dibujar los cristales que se forman."
+  ],
+  "safetyRecommendations": [
+    "El adulto manipula el agua caliente; los participantes no la tocan.",
+    "No ingerir la disolución ni los cristales.",
+    "Mantener el vaso fuera del alcance de niños pequeños."
+  ],
+  "supervision": "Adulto responsable durante toda la actividad.",
+  "learningObjectives": [
+    "Describir qué es una disolución sobresaturada.",
+    "Relacionar la formación de cristales con el enfriamiento de una disolución."
+  ],
+  "scientificExplanation": "Cuando una disolución se sobresatura, la sustancia disuelta forma una fase sólida con un patrón ordenado de átomos o moléculas: los cristales.",
+  "adaptationsByAge": {
+    "10": "Observar los cristales cada día y dibujar su crecimiento.",
+    "14": "Comparar la sal con el alumbre y explicar por qué forman cristales de forma distinta."
+  },
+  "participantLimitations": "Ninguna específica; vigilar la temperatura del agua.",
+  "sourceId": "wikipedia-crystallization",
+  "sourceTitle": "Crystallization - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Crystallization",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:35.0583726Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

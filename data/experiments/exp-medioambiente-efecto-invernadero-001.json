@@ -1,0 +1,87 @@
+{
+  "id": "exp-medioambiente-efecto-invernadero-001",
+  "title": "Efecto invernadero en dos botellas",
+  "description": "Comparar la temperatura de dos botellas, una tapada con plástico y otra abierta, bajo una lámpara.",
+  "category": "Medioambiente",
+  "scientificConcepts": [
+    "efecto invernadero",
+    "radiación infrarroja",
+    "gases de efecto invernadero"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 12,
+  "estimatedDurationMinutes": 45,
+  "materials": [
+    {
+      "name": "Dos botellas de plástico transparentes",
+      "quantity": "2",
+      "unit": "unidades",
+      "notes": "Del mismo tamaño."
+    },
+    {
+      "name": "Dos termómetros de ambiente",
+      "quantity": "2",
+      "unit": "unidades",
+      "notes": "Uno en cada botella."
+    },
+    {
+      "name": "Film transparente",
+      "quantity": "1",
+      "unit": "trozo",
+      "notes": "Para tapar una botella."
+    },
+    {
+      "name": "Lámpara de mesa",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Como fuente de calor."
+    },
+    {
+      "name": "Cronómetro",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para registrar la temperatura cada 5 minutos."
+    }
+  ],
+  "instructions": [
+    "Colocar un termómetro dentro de cada botella y anotar la temperatura inicial.",
+    "Cerrar una botella con film transparente y dejar la otra abierta.",
+    "Colocar ambas botellas a la misma distancia de la lámpara durante 20 minutos.",
+    "Anotar la temperatura cada 5 minutos y comparar."
+  ],
+  "safetyRecommendations": [
+    "No tocar la lámpara ni las botellas mientras están calientes.",
+    "Colocar la lámpara sobre una superficie estable y alejada del borde de la mesa.",
+    "Usar termómetros de ambiente, no de cristal con mercurio."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Describir cómo los gases atrapan la radiación infrarroja.",
+    "Relacionar el efecto invernadero con el aumento de temperatura."
+  ],
+  "scientificExplanation": "Los gases de efecto invernadero, como el dióxido de carbono y el vapor de agua, absorben la radiación infrarroja que emite la superficie terrestre. Así se reduce la pérdida de calor y la superficie se calienta. La analogía con la botella es simplificada: en la atmósfera el calor se transmite por colisiones entre moléculas, no por reemisión de fotones.",
+  "adaptationsByAge": {
+    "8": "Predecir qué botella se calentará más y comprobarlo.",
+    "12": "Comparar las curvas de temperatura y explicar por qué la botella cerrada se calienta más."
+  },
+  "participantLimitations": "Ninguna específica.",
+  "sourceId": "wikipedia-greenhouse-effect",
+  "sourceTitle": "Greenhouse effect - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Greenhouse_effect",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:35.0254555Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

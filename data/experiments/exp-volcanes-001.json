@@ -1,0 +1,97 @@
+{
+  "id": "exp-volcanes-001",
+  "title": "Erupción de un volcán modelo con bicarbonato y vinagre",
+  "description": "Reacción ácido-base entre bicarbonato de sodio y ácido acético que libera dióxido de carbono y simula una erupción volcánica.",
+  "category": "Ciencias de la Tierra",
+  "scientificConcepts": [
+    "reacción ácido-base",
+    "dióxido de carbono",
+    "gases y presión",
+    "volcanes"
+  ],
+  "minimumAge": 6,
+  "maximumAge": 14,
+  "estimatedDurationMinutes": 45,
+  "materials": [
+    {
+      "name": "Bicarbonato de sodio",
+      "quantity": "3",
+      "unit": "cucharadas",
+      "notes": "Polvo blanco. Solo lo manipula el adulto."
+    },
+    {
+      "name": "Vinagre blanco",
+      "quantity": "100",
+      "unit": "ml",
+      "notes": "Ácido acético diluido. Solo lo vierte el adulto."
+    },
+    {
+      "name": "Detergente para platos",
+      "quantity": "1",
+      "unit": "chorrito",
+      "notes": "Para que la espuma sea visible."
+    },
+    {
+      "name": "Colorante alimentario",
+      "quantity": "2",
+      "unit": "gotas",
+      "notes": "Opcional."
+    },
+    {
+      "name": "Recipiente bajo o bandeja",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para contener el derrame."
+    },
+    {
+      "name": "Gafas de protección",
+      "quantity": "1",
+      "unit": "par por participante",
+      "notes": "Obligatorias."
+    }
+  ],
+  "instructions": [
+    "Construir la base del volcán con arcilla o masa alrededor de un vaso o botella.",
+    "Colocar el vaso dentro de la bandeja y verter el bicarbonato con un chorrito de detergente.",
+    "Preguntar a los participantes qué creen que ocurrirá antes de añadir el vinagre.",
+    "Añadir el vinagre (con colorante si se usa) y observar la reacción.",
+    "Anotar observaciones y comparar con las predicciones."
+  ],
+  "safetyRecommendations": [
+    "Gafas de protección para todos los participantes durante la reacción.",
+    "El adulto responsable manipula el vinagre y el bicarbonato.",
+    "No ingerir ningún material.",
+    "Lavarse las manos al terminar.",
+    "Limpiar el derrame de inmediato para evitar resbalones."
+  ],
+  "supervision": "Adulto responsable durante toda la actividad.",
+  "learningObjectives": [
+    "Describir qué produce una reacción entre un ácido y una base.",
+    "Relacionar la liberación de gas con el aumento de presión en un volcán."
+  ],
+  "scientificExplanation": "El bicarbonato de sodio reacciona con el ácido acético del vinagre y produce acetato de sodio, agua y dióxido de carbono. El gas forma burbujas y el detergente retiene la espuma, lo que simula la expulsión de material desde un volcán. En los volcanes reales, los gases disueltos en el magma son los que impulsan la erupción.",
+  "adaptationsByAge": {
+    "8": "Lenguaje sencillo; predicciones guiadas y dibujo de lo observado.",
+    "14": "Añadir cálculo de cantidades estequiométricas orientativas y discusión sobre la presión de los gases en magmas reales."
+  },
+  "participantLimitations": "Vigilar alergias y sensibilidad cutánea al detergente y al colorante. Ningún participante debe manipular el vinagre sin supervisión.",
+  "sourceId": "wikipedia-sodium-bicarbonate",
+  "sourceTitle": "Sodium bicarbonate - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sodium_bicarbonate",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:31:17.2084491Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

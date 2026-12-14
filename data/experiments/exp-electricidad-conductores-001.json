@@ -1,0 +1,81 @@
+{
+  "id": "exp-electricidad-conductores-001",
+  "title": "Conductores y aislantes",
+  "description": "Comprobar qué materiales dejan pasar la corriente en un circuito sencillo.",
+  "category": "Electricidad",
+  "scientificConcepts": [
+    "conductores",
+    "aislantes",
+    "electrones libres"
+  ],
+  "minimumAge": 6,
+  "maximumAge": 10,
+  "estimatedDurationMinutes": 30,
+  "materials": [
+    {
+      "name": "Pila de 1,5 V con portapilas",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Solo pilas de 1,5 V."
+    },
+    {
+      "name": "LED pequeño",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Indicador."
+    },
+    {
+      "name": "Cables con pinzas de cocodrilo",
+      "quantity": "3",
+      "unit": "unidades",
+      "notes": "Aislados."
+    },
+    {
+      "name": "Materiales a probar (clip metálico, moneda, goma, madera, papel)",
+      "quantity": "6",
+      "unit": "unidades",
+      "notes": "Secos."
+    }
+  ],
+  "instructions": [
+    "Montar un circuito con la pila, el LED y dos cables abiertos.",
+    "Conectar los cables a cada material y observar si el LED se enciende.",
+    "Anotar en una tabla qué materiales conducen y cuáles no.",
+    "Explicar qué tienen en común los conductores."
+  ],
+  "safetyRecommendations": [
+    "No probar con enchufes ni cables de red.",
+    "No usar materiales húmedos.",
+    "Lavarse las manos después de tocar las monedas y los clips."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Clasificar materiales en conductores y aislantes.",
+    "Explicar por qué los metales conducen la corriente."
+  ],
+  "scientificExplanation": "Los metales tienen un mar de electrones deslocalizados, que se mueven con facilidad y transportan la carga. Los aislantes oponen resistencia al paso de la carga, por eso el LED no se enciende con ellos.",
+  "adaptationsByAge": {
+    "6": "Separar los materiales en dos grupos: los que encienden el LED y los que no.",
+    "10": "Predecir qué materiales conducirán y justificar la predicción."
+  },
+  "participantLimitations": "Vigilar alergias al níquel al tocar monedas o clips.",
+  "sourceId": "wikipedia-electrical-conductor",
+  "sourceTitle": "Electrical conductor - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Electrical_conductor",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.8365684Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "exp-magnetismo-imanes-001",
+  "title": "Polos de los imanes",
+  "description": "Comprobar qué polos de dos imanes se atraen y cuáles se repelen.",
+  "category": "Magnetismo",
+  "scientificConcepts": [
+    "imán",
+    "polos magnéticos",
+    "atracción"
+  ],
+  "minimumAge": 6,
+  "maximumAge": 10,
+  "estimatedDurationMinutes": 30,
+  "materials": [
+    {
+      "name": "Imanes de barra",
+      "quantity": "2",
+      "unit": "unidades",
+      "notes": "Marcar un extremo de cada uno."
+    },
+    {
+      "name": "Clips metálicos",
+      "quantity": "10",
+      "unit": "unidades",
+      "notes": "Para observar la atracción."
+    },
+    {
+      "name": "Hoja de papel con tabla",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para anotar resultados."
+    }
+  ],
+  "instructions": [
+    "Marcar con un rotulador un extremo de cada imán.",
+    "Acercar los imanes por distintos extremos y anotar si se atraen o se separan.",
+    "Usar los clips para comprobar qué extremos atraen el metal.",
+    "Completar la tabla y explicar la regla de los polos."
+  ],
+  "safetyRecommendations": [
+    "Mantener los imanes lejos de móviles, tarjetas y relojes.",
+    "Imanes pequeños fuera del alcance de niños menores de 3 años; si se tragan, avisar al médico.",
+    "No dejar imanes pequeños juntos formando bolas."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Identificar los polos de un imán.",
+    "Predecir qué polos se atraen."
+  ],
+  "scientificExplanation": "Los imanes tienen dos polos: al acercar polos opuestos, se atraen.",
+  "adaptationsByAge": {
+    "6": "Jugar a encontrar pares de imanes que se pegan.",
+    "10": "Formular la regla de atracción y repulsión y comprobarla con los cuatro casos."
+  },
+  "participantLimitations": "No usar imanes con niños menores de 3 años por riesgo de ingestión.",
+  "sourceId": "wikipedia-magnet",
+  "sourceTitle": "Magnet - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Magnet",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.9923647Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

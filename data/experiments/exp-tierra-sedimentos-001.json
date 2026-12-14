@@ -1,0 +1,88 @@
+{
+  "id": "exp-tierra-sedimentos-001",
+  "title": "Formación de una roca sedimentaria",
+  "description": "Simular cómo se depositan y compactan los sedimentos para formar una roca sedimentaria modelo.",
+  "category": "Ciencias de la Tierra",
+  "scientificConcepts": [
+    "sedimentación",
+    "compactación",
+    "cementación",
+    "fósiles"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 12,
+  "estimatedDurationMinutes": 45,
+  "materials": [
+    {
+      "name": "Arena fina",
+      "quantity": "200",
+      "unit": "g",
+      "notes": "Limpia y seca."
+    },
+    {
+      "name": "Grava pequeña",
+      "quantity": "100",
+      "unit": "g",
+      "notes": "Limpia."
+    },
+    {
+      "name": "Escayola o yeso",
+      "quantity": "50",
+      "unit": "g",
+      "notes": "Como cemento; lo prepara el adulto."
+    },
+    {
+      "name": "Vaso de plástico transparente",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para capas."
+    },
+    {
+      "name": "Fósil de juguete o concha pequeña",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Opcional."
+    }
+  ],
+  "instructions": [
+    "Colocar capas alternas de arena, grava y, si se usa, el fósil de juguete en el vaso.",
+    "El adulto prepara la escayola con agua y la vierte sobre la última capa.",
+    "Dejar secar durante 24 horas.",
+    "Romper el vaso y observar las capas y el fósil."
+  ],
+  "safetyRecommendations": [
+    "El adulto prepara la escayola; no inhalar el polvo.",
+    "No ingerir los materiales.",
+    "Lavarse las manos después de tocar la escayola."
+  ],
+  "supervision": "Adulto responsable durante toda la actividad.",
+  "learningObjectives": [
+    "Describir la formación de una roca sedimentaria por depósito y cementación.",
+    "Explicar por qué los fósiles aparecen en rocas sedimentarias."
+  ],
+  "scientificExplanation": "Las rocas sedimentarias se forman cuando los sedimentos depositados en la superficie se compactan y cementan, un proceso que incluye la compactación y la litificación. Los fósiles se conservan sobre todo en este tipo de roca.",
+  "adaptationsByAge": {
+    "8": "Dibujar las capas antes y después del secado.",
+    "12": "Comparar el resultado con una roca real y señalar las capas."
+  },
+  "participantLimitations": "Vigilar alergias respiratorias al polvo de escayola.",
+  "sourceId": "wikipedia-sedimentary-rock",
+  "sourceTitle": "Sedimentary rock - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sedimentary_rock",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:35.1641759Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "exp-tierra-rocas-001",
+  "title": "Clasificación de rocas",
+  "description": "Observar muestras de rocas con lupa y clasificarlas en ígneas, sedimentarias y metamórficas.",
+  "category": "Ciencias de la Tierra",
+  "scientificConcepts": [
+    "rocas ígneas",
+    "rocas sedimentarias",
+    "rocas metamórficas",
+    "minerales"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 14,
+  "estimatedDurationMinutes": 40,
+  "materials": [
+    {
+      "name": "Muestras de rocas variadas",
+      "quantity": "6",
+      "unit": "unidades",
+      "notes": "Sin aristas afiladas; pueden ser de un museo o tienda."
+    },
+    {
+      "name": "Lupa",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Una por grupo."
+    },
+    {
+      "name": "Tabla de clasificación",
+      "quantity": "1",
+      "unit": "hoja",
+      "notes": "Para anotar las observaciones."
+    },
+    {
+      "name": "Gafas de protección",
+      "quantity": "1",
+      "unit": "par por participante",
+      "notes": "Si se raya o se parte alguna roca."
+    }
+  ],
+  "instructions": [
+    "Observar cada muestra con la lupa y anotar color, textura y brillo.",
+    "Buscar capas, fósiles o granos visibles.",
+    "Clasificar las muestras en ígneas, sedimentarias o metamórficas.",
+    "Comparar la clasificación con la de otros grupos y justificarla."
+  ],
+  "safetyRecommendations": [
+    "No golpear rocas para romperlas.",
+    "No llevarse las muestras a la boca.",
+    "Lavarse las manos después de manipularlas."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Describir los tres grandes grupos de rocas.",
+    "Justificar una clasificación con observaciones."
+  ],
+  "scientificExplanation": "Las rocas se agrupan en tres grandes tipos: ígneas, sedimentarias y metamórficas. La clasificación depende de su origen y de los procesos que las formaron.",
+  "adaptationsByAge": {
+    "8": "Clasificar por color y textura en dos grupos.",
+    "14": "Relacionar las capas o los granos observados con el origen de cada roca."
+  },
+  "participantLimitations": "Vigilar alergias al polvo y a los minerales.",
+  "sourceId": "wikipedia-rock-geology",
+  "sourceTitle": "Rock (geology) - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rock_(geology)",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:35.1436735Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

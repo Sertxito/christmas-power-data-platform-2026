@@ -1,0 +1,87 @@
+{
+  "id": "exp-energia-cinetica-001",
+  "title": "Energía cinética con carritos",
+  "description": "Soltar carritos de distinta masa y velocidad por una rampa para comparar su energía de movimiento.",
+  "category": "Energía",
+  "scientificConcepts": [
+    "energía cinética",
+    "masa",
+    "velocidad"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 12,
+  "estimatedDurationMinutes": 40,
+  "materials": [
+    {
+      "name": "Rampa de madera o cartón rígido",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Con inclinación fija."
+    },
+    {
+      "name": "Carritos de juguete de distinta masa",
+      "quantity": "2",
+      "unit": "unidades",
+      "notes": "Uno más pesado que el otro."
+    },
+    {
+      "name": "Cronómetro",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Puede ser un teléfono."
+    },
+    {
+      "name": "Cinta métrica",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para medir la distancia recorrida."
+    },
+    {
+      "name": "Tope de goma o cartón",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para detener el carrito al final."
+    }
+  ],
+  "instructions": [
+    "Colocar la rampa con una inclinación fija y el tope al final.",
+    "Soltar cada carrito desde la misma altura y medir la distancia que recorre tras el tope.",
+    "Repetir con los dos carritos y cambiar la altura de salida.",
+    "Anotar los resultados y comparar."
+  ],
+  "safetyRecommendations": [
+    "Despejar la zona de la rampa para que nadie pise el recorrido.",
+    "No colocar la rampa sobre escaleras ni sobre mesas altas.",
+    "Soltar los carritos sin empujarlos."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Describir la energía cinética como energía del movimiento.",
+    "Relacionar la energía cinética con la masa y la velocidad."
+  ],
+  "scientificExplanation": "La energía cinética es la energía que tiene un objeto por su movimiento. Depende de la masa y del cuadrado de la velocidad: en la energía cinética clásica, la mitad de la masa por el cuadrado de la velocidad.",
+  "adaptationsByAge": {
+    "8": "Comparar qué carrito llega más lejos.",
+    "12": "Calcular la energía cinética con la fórmula a partir de velocidades medidas."
+  },
+  "participantLimitations": "Ninguna específica.",
+  "sourceId": "wikipedia-kinetic-energy",
+  "sourceTitle": "Kinetic energy - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kinetic_energy",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.8653075Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

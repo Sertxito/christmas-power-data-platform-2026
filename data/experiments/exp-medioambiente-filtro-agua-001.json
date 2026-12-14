@@ -1,0 +1,94 @@
+{
+  "id": "exp-medioambiente-filtro-agua-001",
+  "title": "Filtro casero de agua",
+  "description": "Construir un filtro con capas de grava, arena y carbón vegetal y comparar el agua antes y después.",
+  "category": "Medioambiente",
+  "scientificConcepts": [
+    "filtración",
+    "tamizado",
+    "adsorción",
+    "impurezas"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 12,
+  "estimatedDurationMinutes": 45,
+  "materials": [
+    {
+      "name": "Botella de plástico cortada por la mitad",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "La parte superior se da vuelta como embudo."
+    },
+    {
+      "name": "Algodón o gasa",
+      "quantity": "1",
+      "unit": "trozo",
+      "notes": "Para cerrar el fondo del embudo."
+    },
+    {
+      "name": "Grava fina",
+      "quantity": "1",
+      "unit": "puñado",
+      "notes": "Limpia."
+    },
+    {
+      "name": "Arena fina",
+      "quantity": "1",
+      "unit": "puñado",
+      "notes": "Limpia y seca."
+    },
+    {
+      "name": "Carbón vegetal triturado",
+      "quantity": "1",
+      "unit": "puñado",
+      "notes": "Sin aditivos."
+    },
+    {
+      "name": "Agua turbia (con un poco de tierra)",
+      "quantity": "250",
+      "unit": "ml",
+      "notes": "Nunca se bebe."
+    }
+  ],
+  "instructions": [
+    "Colocar el algodón en el cuello de la botella invertida.",
+    "Añadir capas de carbón, arena y grava, de abajo hacia arriba.",
+    "Verter despacio el agua turbia y recoger el agua filtrada.",
+    "Comparar el agua antes y después y anotar qué impurezas se quedan."
+  ],
+  "safetyRecommendations": [
+    "El agua filtrada NO es potable: no beberla en ningún caso.",
+    "Usar guantes al manipular la tierra y el carbón.",
+    "Lavarse las manos al terminar."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Describir la filtración como separación de partículas al pasar el agua por materiales porosos.",
+    "Comparar el agua antes y después de filtrar."
+  ],
+  "scientificExplanation": "Los filtros eliminan sustancias no deseadas mediante procesos como el tamizado y la adsorción, usando materiales como arena o carbón. Este filtro casero reduce la turbidez, pero no elimina microbios: el agua no es apta para beber.",
+  "adaptationsByAge": {
+    "8": "Dibujar las capas y señalar cuál retiene más tierra.",
+    "12": "Probar otra combinación de capas y comparar la claridad del agua."
+  },
+  "participantLimitations": "Vigilar alergias al polvo de carbón y a la tierra.",
+  "sourceId": "wikipedia-water-filter",
+  "sourceTitle": "Water filter - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Water_filter",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:35.0429279Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

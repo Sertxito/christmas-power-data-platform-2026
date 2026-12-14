@@ -1,0 +1,82 @@
+{
+  "id": "exp-biologia-fotosintesis-001",
+  "title": "Oxígeno liberado por una planta acuática",
+  "description": "Observar las burbujas de oxígeno que libera una planta acuática iluminada.",
+  "category": "Biología",
+  "scientificConcepts": [
+    "fotosíntesis",
+    "oxígeno",
+    "dióxido de carbono",
+    "luz"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 12,
+  "estimatedDurationMinutes": 45,
+  "materials": [
+    {
+      "name": "Planta acuática (Elodea o similar)",
+      "quantity": "1",
+      "unit": "ramita",
+      "notes": "De vivero o tienda de acuarios."
+    },
+    {
+      "name": "Vaso de cristal o plástico transparente",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Con agua del grifo."
+    },
+    {
+      "name": "Lámpara de mesa",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Colocada a 15 cm del vaso, sin tocar el agua."
+    },
+    {
+      "name": "Reloj o cronómetro",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para contar las burbujas."
+    }
+  ],
+  "instructions": [
+    "Llenar el vaso con agua y colocar la ramita con el extremo cortado hacia arriba.",
+    "Colocar la lámpara a unos 15 cm del vaso y encenderla.",
+    "Contar las burbujas que suben en 5 minutos.",
+    "Repetir con la lámpara apagada o a mayor distancia y comparar."
+  ],
+  "safetyRecommendations": [
+    "La lámpara no debe tocar el agua ni quedar en contacto con el vaso.",
+    "No ingerir las plantas ni el agua del vaso.",
+    "Lavarse las manos al terminar."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Describir la fotosíntesis como uso de la luz para producir azúcares y oxígeno.",
+    "Relacionar la intensidad de la luz con la producción de oxígeno."
+  ],
+  "scientificExplanation": "La fotosíntesis convierte la energía de la luz en energía química, divide el agua para liberar oxígeno y fija el dióxido de carbono en azúcares.",
+  "adaptationsByAge": {
+    "8": "Contar las burbujas con la luz encendida y apagada.",
+    "12": "Medir el número de burbujas a distintas distancias de la lámpara y representar los datos."
+  },
+  "participantLimitations": "Ninguna específica.",
+  "sourceId": "wikipedia-photosynthesis",
+  "sourceTitle": "Photosynthesis - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Photosynthesis",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.7196454Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

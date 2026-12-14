@@ -1,0 +1,87 @@
+{
+  "id": "exp-biologia-levadura-001",
+  "title": "La levadura produce gas",
+  "description": "Medir el gas que produce la levadura al fermentar azúcar en agua tibia.",
+  "category": "Biología",
+  "scientificConcepts": [
+    "fermentación",
+    "levadura",
+    "dióxido de carbono"
+  ],
+  "minimumAge": 8,
+  "maximumAge": 12,
+  "estimatedDurationMinutes": 35,
+  "materials": [
+    {
+      "name": "Levadura seca",
+      "quantity": "5",
+      "unit": "g",
+      "notes": "Una cucharadita."
+    },
+    {
+      "name": "Azúcar",
+      "quantity": "10",
+      "unit": "g",
+      "notes": "Una cucharadita."
+    },
+    {
+      "name": "Agua tibia",
+      "quantity": "100",
+      "unit": "ml",
+      "notes": "No caliente: unos 35 ºC."
+    },
+    {
+      "name": "Botella de plástico",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Con tapón de rosca."
+    },
+    {
+      "name": "Globo",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Para colocar sobre la boca de la botella."
+    }
+  ],
+  "instructions": [
+    "Mezclar agua tibia, azúcar y levadura dentro de la botella.",
+    "Colocar el globo sobre la boca de la botella sin cerrarla del todo.",
+    "Dejar reposar 30 minutos en un lugar templado y observar el globo.",
+    "Anotar cuánto se hincha el globo y comentar qué gas lo llena."
+  ],
+  "safetyRecommendations": [
+    "El agua debe estar tibia, no caliente.",
+    "No ingerir la mezcla.",
+    "Lavarse las manos después de manipular la levadura."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Describir la fermentación como transformación de azúcares por levaduras.",
+    "Relacionar la producción de gas con el hinchado del globo."
+  ],
+  "scientificExplanation": "La levadura convierte azúcares en dióxido de carbono y alcohol mediante fermentación. El gas forma burbujas y hace que la masa se hinche.",
+  "adaptationsByAge": {
+    "8": "Observar el globo y dibujar cómo cambia cada 10 minutos.",
+    "12": "Comparar la producción de gas con agua fría y con agua tibia."
+  },
+  "participantLimitations": "Vigilar alergias alimentarias a la levadura.",
+  "sourceId": "wikipedia-yeast",
+  "sourceTitle": "Yeast - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Yeast",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.7781932Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}

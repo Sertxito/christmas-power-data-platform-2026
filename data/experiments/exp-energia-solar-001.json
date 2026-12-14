@@ -1,0 +1,81 @@
+{
+  "id": "exp-energia-solar-001",
+  "title": "Panel solar que hace funcionar un motor",
+  "description": "Usar un pequeño panel solar para encender un LED o girar un motor bajo una lámpara.",
+  "category": "Energía",
+  "scientificConcepts": [
+    "energía solar",
+    "célula fotovoltaica",
+    "conversión de energía"
+  ],
+  "minimumAge": 10,
+  "maximumAge": 14,
+  "estimatedDurationMinutes": 40,
+  "materials": [
+    {
+      "name": "Panel solar de juguete (5 V)",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Pequeño, de los que se venden para proyectos escolares."
+    },
+    {
+      "name": "Motor pequeño o LED",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Compatible con el panel."
+    },
+    {
+      "name": "Cables con pinzas de cocodrilo",
+      "quantity": "2",
+      "unit": "unidades",
+      "notes": "Aislados."
+    },
+    {
+      "name": "Lámpara de mesa",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "Como fuente de luz."
+    }
+  ],
+  "instructions": [
+    "Conectar el motor o el LED al panel con los cables.",
+    "Colocar el panel bajo la lámpara y observar si el motor gira o el LED se enciende.",
+    "Acercar y alejar la lámpara y anotar cómo cambia el resultado.",
+    "Tapar parte del panel y comparar."
+  ],
+  "safetyRecommendations": [
+    "La lámpara puede calentarse: no tocar la bombilla al terminar.",
+    "No mirar la lámpara ni el panel de cerca durante mucho tiempo.",
+    "No conectar el panel a la red eléctrica."
+  ],
+  "supervision": "Adulto presente durante toda la actividad.",
+  "learningObjectives": [
+    "Describir la conversión de luz en electricidad.",
+    "Relacionar la intensidad de la luz con la energía producida."
+  ],
+  "scientificExplanation": "Una célula solar, o fotovoltaica, convierte directamente la energía de la luz en electricidad mediante el efecto fotovoltaico.",
+  "adaptationsByAge": {
+    "10": "Medir cuánto gira el motor con la lámpara a distintas distancias.",
+    "14": "Asociar la potencia obtenida con la intensidad de la luz y explicar la relación."
+  },
+  "participantLimitations": "Ninguna específica.",
+  "sourceId": "wikipedia-solar-cell",
+  "sourceTitle": "Solar cell - Wikipedia (en)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Solar_cell",
+  "sourceType": "enciclopedia",
+  "reviewStatus": "reviewed",
+  "reviewedBy": "sergio.hierro.cinos@avanade.com",
+  "reviewedAt": "2026-12-09T16:44:34.8926920Z",
+  "provenance": {
+    "originalFields": [
+      "materials",
+      "instructions",
+      "safetyRecommendations"
+    ],
+    "generatedFields": [
+      "learningObjectives",
+      "scientificExplanation",
+      "adaptationsByAge"
+    ]
+  }
+}
