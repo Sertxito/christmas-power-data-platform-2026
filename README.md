@@ -127,3 +127,4 @@ El script se niega si la ficha no tiene una URL de fuente válida.
 - `docs/OBSERVABILITY.md` — instrumentación, atributos, OTLP y diagnóstico.
 - `docs/DEMO-RUNBOOK.md` — guion de las dos demos.
 - `docs/VERSIONS.md` — versiones verificadas y desviaciones.
+- [`docs/Encontré_el_experimento_perfecto.pdf`](docs/Encontr%C3%A9_el_experimento_perfecto.pdf) — sesión de presentación del experimento.
