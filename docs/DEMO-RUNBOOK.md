@@ -11,7 +11,9 @@ Sesión de 30 minutos en total, incluidas las diapositivas. Ambas demos requiere
 - [ ] `./scripts/preflight.ps1` sin ERROR. Revisar los WARN.
 - [ ] Ensayo completo de las dos demos (abajo) con las respuestas esperadas.
 
-## Resultados observados en el ensayo (2026-12-09)
+## Resultados de referencia (ensayo del 2026-12-09)
+
+Tu ejecución puede variar en tiempos e identificadores; lo que debe cumplirse es la forma de la respuesta y los spans.
 
 - Volcanes 8 años, 45 min: `exp-volcanes-001`, validación `ok`, 14 s aprox. Planificación suma 45 min.
 - Adaptación a 14 años con `keepExperiment: true`: mismo experimento, validación `ok`.

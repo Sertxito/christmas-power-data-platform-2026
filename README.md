@@ -10,6 +10,7 @@ Estado: **código compilado y con pruebas unitarias en verde. La integración co
 - Node.js 24.x (Angular CLI 22.3.0 exige `^24.15.0` en la línea 24).
 - Azure CLI con sesión iniciada (`az login`). Identidad: `DefaultAzureCredential`.
 - Docker Desktop **o Podman** (solo para Aspire Dashboard). Los scripts usan Docker si está instalado y Podman si no.
+- Los scripts son `.ps1`: PowerShell 7 (`pwsh`) funciona en Windows, macOS y Linux. Las líneas `$env:VAR = 'valor'` equivalen a `export VAR=valor` en Bash. El flujo está probado en Windows.
 - Recursos Azure en tu suscripción: Azure AI Search y Azure OpenAI con los despliegues `gpt-4.1` y `text-embedding-3-small`. Se crean con el template de `infra/bicep/` (ver la siguiente sección).
 
 ## Aprovisionamiento de Azure
@@ -75,7 +76,17 @@ dotnet test tests/unit/ScienceActivityAgent.Tests.Unit.csproj
 ./scripts/preflight.ps1
 ```
 
-Frontend: `cd src/frontend && npm install && npx ng build` (`npm install` respeta el lockfile).
+Frontend: antes del paso 5, instalar sus dependencias una vez: `cd src/frontend && npm ci` (usa el lockfile). `start-frontend.ps1` necesita esa carpeta `node_modules`.
+
+## Reproducir las demos
+
+El guion completo, con las peticiones exactas y los resultados de referencia, está en `docs/DEMO-RUNBOOK.md`. Para un entorno nuevo:
+
+1. Aprovisionar Azure (sección «Aprovisionamiento de Azure») y definir `AzureSearch__Endpoint` y `AzureOpenAI__Endpoint`.
+2. `./scripts/load-catalog.ps1` (debe cargar 30 documentos).
+3. `./scripts/start-dashboard.ps1`, `./scripts/start-api.ps1` y `./scripts/start-frontend.ps1`.
+4. `./scripts/preflight.ps1` sin ERROR.
+5. Demo 1 y demo 2 según el runbook. Los fallos de la demo 2 son inducidos: `./scripts/start-api.ps1 -Mode latency` o `-Mode error`, o las variables `DemoFaults__*` directamente.
 
 ## Revisión humana de fichas
 
@@ -103,6 +114,9 @@ El script se niega si la ficha no tiene una URL de fuente válida.
 - **502 con `traceId`**: fallo de una dependencia. Buscar el `traceId` en Aspire Dashboard.
 - **422 con errores de validación**: la propuesta no cumple las reglas (suma de minutos, edad, ficha sin revisar). Ver `errors` en la respuesta.
 - **409**: ya hay una actividad generándose. Esperar a que termine.
+- **`403` justo después del aprovisionamiento**: los roles RBAC tardan unos minutos en aplicarse. Esperar y volver a intentar.
+- **`dotnet`, `node` o `az` no se reconocen**: instalar la herramienta y abrir una terminal nueva para que cargue el PATH.
+- **`start-frontend.ps1` no arranca o no encuentra `node_modules`**: ejecutar `npm ci` en `src/frontend`.
 - **`Falta AzureSearch__Endpoint`**: definir las variables de la sección anterior en la sesión que lanza el script.
 
 ## Documentación
